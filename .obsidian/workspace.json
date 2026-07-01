@@ -1,0 +1,205 @@
+{
+  "main": {
+    "id": "2f2826b9e1d67a94",
+    "type": "split",
+    "children": [
+      {
+        "id": "18434c92b309cad1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3fa1bbb049863a40",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Infra_Learning/2026-04-29.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-04-29"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f5fce00940b143b6",
+    "type": "split",
+    "children": [
+      {
+        "id": "cff536866f3133d8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "792230e9f319969f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "7901c9ceecc849d9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "9095e12fededa167",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "02e392a34f857872",
+    "type": "split",
+    "children": [
+      {
+        "id": "bfd1b4f4a8a2ed1e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4434bae1a010ae96",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Infra_Learning/2026-04-29.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "2026-04-29 的反向链接列表"
+            }
+          },
+          {
+            "id": "050777089f211c32",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Infra_Learning/2026-04-29.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "2026-04-29 的出链列表"
+            }
+          },
+          {
+            "id": "f8e68928bfa4c595",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "058b14b6ac3821c6",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "153ad0ed8b88c25d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Infra_Learning/2026-04-29.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "2026-04-29 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "3fa1bbb049863a40",
+  "lastOpenFiles": [
+    "Infra_Learning/pytorch_prerequisites_teaching_repo/docs/01-cpp-for-pytorch.md",
+    "2026-05-07.md",
+    "Infra_Learning/2026-04-29.md",
+    "Infra_Learning/pytorch_prerequisites_teaching_repo/docs/02-cuda-for-pytorch.md",
+    "未命名 1.base",
+    "未命名.base",
+    "指标.md",
+    "Infra_Learning/pytorch_prerequisites_teaching_repo/docs/00-roadmap.md",
+    "Infra_Learning/pytorch_prerequisites_teaching_repo/docs/07-iteration-guide.md",
+    "Infra_Learning/pytorch_prerequisites_teaching_repo/docs/06-pybind11.md",
+    "Infra_Learning/pytorch_prerequisites_teaching_repo/docs/05-dl-systems.md",
+    "Infra_Learning/pytorch_prerequisites_teaching_repo/docs/04-compiler-basics.md",
+    "Infra_Learning/pytorch_prerequisites_teaching_repo/docs/03-autograd.md",
+    "Infra_Learning/pytorch_prerequisites_teaching_repo/README.md",
+    "Infra_Learning",
+    "未命名.canvas"
+  ]
+}
