@@ -11,14 +11,17 @@
             "id": "3fa1bbb049863a40",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Infra_Learning/2026-04-29.md",
-                "mode": "source",
-                "source": false
+                "file": "未命名.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
+                }
               },
-              "icon": "lucide-file",
-              "title": "2026-04-29"
+              "icon": "lucide-layout-dashboard",
+              "title": "未命名"
             }
           }
         ]
@@ -183,11 +186,20 @@
       "bases:新建数据库": false
     }
   },
-  "active": "3fa1bbb049863a40",
+  "active": "792230e9f319969f",
   "lastOpenFiles": [
+    "工作/指标.md",
+    "工作/DLC2D机制.md",
+    "工作/git提交记录.md",
+    "工作/经验.md",
+    "工作/日志/2026-04-29.md",
+    "工作/日志/2026-07-01.md",
+    "工作/日志/日报.md",
+    "工作/日志",
+    "未命名.canvas",
+    "Infra_Learning/pytorch_prerequisites_teaching_repo/README.md",
     "Infra_Learning/pytorch_prerequisites_teaching_repo/docs/01-cpp-for-pytorch.md",
     "2026-05-07.md",
-    "Infra_Learning/2026-04-29.md",
     "Infra_Learning/pytorch_prerequisites_teaching_repo/docs/02-cuda-for-pytorch.md",
     "未命名 1.base",
     "未命名.base",
@@ -198,8 +210,6 @@
     "Infra_Learning/pytorch_prerequisites_teaching_repo/docs/05-dl-systems.md",
     "Infra_Learning/pytorch_prerequisites_teaching_repo/docs/04-compiler-basics.md",
     "Infra_Learning/pytorch_prerequisites_teaching_repo/docs/03-autograd.md",
-    "Infra_Learning/pytorch_prerequisites_teaching_repo/README.md",
-    "Infra_Learning",
-    "未命名.canvas"
+    "Infra_Learning"
   ]
 }
