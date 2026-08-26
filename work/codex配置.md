@@ -24,8 +24,6 @@ tmux attach -t codex
 tmux kill-session -t codex
 
 
-
-
 题外：vim与nano编辑器操作
 
 vim
@@ -74,3 +72,4 @@ source ~/.bashrc
 codex-safe codex-full
 
 
+codex CLI ctrl+O复制上一次对话内容
